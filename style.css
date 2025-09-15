@@ -1,0 +1,166 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    width:100%;
+    height:100vh;
+    position:relative;
+    padding:0;
+    margin:0;
+    display:flex;
+}
+
+#sidebar{
+    width:20%;
+    background-color:#0b1978;
+    height:100%;
+}
+#sidebar #logoDiv{
+    display:flex;
+    align-items:center;
+    color:white;
+    gap:10px;
+    padding:15px 25px;
+    
+}
+
+#sidebar #logoDiv img{
+    width:40px;
+    border-radius:40px;
+
+}
+#sidebar .items{
+    margin-top:40px;
+}
+
+#sidebar .items ul{
+    /* width:100%; */
+   list-style:none;
+   margin:0;
+   padding:0;
+}
+
+#sidebar .items ul li{
+    
+    /* background-color:red; */
+    padding:15px 30px;
+    display:flex;
+    gap:10px;
+    font-size:14px;
+    align-items:center;
+    transition:0.3s linear;
+    box-sizing:border-box;
+}
+
+#sidebar .items ul li:hover{
+    background-color:black;
+    /* border-left:3px solid white; */
+    
+}
+
+#sidebar .items ul li i{
+    width:30px;
+    height:30px;
+     display:flex;
+    justify-content:center;
+    color:white;
+    font-size:18px;
+    align-items:center;
+}
+#sidebar .items ul li a{
+    text-decoration:none;
+    font-size:18px;
+    color:white;
+}
+
+.content{
+    width:80%;
+    
+}
+
+.content .header{
+    height:60px;
+    
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+    border-bottom:1px solid lightgray;
+}
+
+.content .header .search{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    border:1px solid #0b1978;
+    padding:10px;
+    border-radius:10px;
+
+}
+
+.content .header .search{
+    color:#0b1978;
+}
+.content .header .search input{
+    border:none;
+    outline:none;
+    width:100%;
+    margin-left:10px;
+    
+}
+.content .header .profile{
+    display:flex;
+    justify-content:flex-start;
+    align-items:center;
+    gap:5px;
+}
+
+.content .header .profile img{
+    width:30px;
+    border-radius:50%;
+}
+
+.content .header .profile i{
+    font-size:28px;
+    color:#0b1978;
+}
+
+.container{
+    width:100%;
+    height:100%;
+    
+}
+table,thead{
+    width:100%;
+   
+   
+    /* padding:20px; */
+    /* border:1px solid lightgray; */
+    padding:10px;
+}
+tr{
+    /* border-bottom:1px solid lightgray; */
+    /* background-color:red; */
+}
+th,td{
+    text-align:start;
+    padding:15px;
+    font-size:17px;
+    border-bottom:1px solid lightgray;
+    
+}
+
+@media(max-width: 400px){
+    #sidebar{
+        display:none;
+    }
+    
+}
+
